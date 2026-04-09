@@ -1,0 +1,26 @@
+[
+    {
+        "roll_no": 101,
+        "name": "Bhakti Balapurkar",
+        "marks": 90.6,
+        "grade": "A1"
+    },
+    {
+        "roll_no": 102,
+        "name": "Sawako",
+        "marks": 89.0,
+        "grade": "A1"
+    },
+    {
+        "roll_no": 105,
+        "name": "Shanaya",
+        "marks": 82.0,
+        "grade": "A2"
+    },
+    {
+        "roll_no": 1010,
+        "name": "Ajay Balapurkar",
+        "marks": 59.0,
+        "grade": "A2"
+    }
+]
